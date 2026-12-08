@@ -1,0 +1,60 @@
+@import url('https://googleapis.com');
+.backgroundColor {
+    background-color: rgb(108, 145, 213);
+}
+
+.yellow {
+    color: rgb(253, 238, 0);
+}
+
+.white {
+    color: white;
+}
+
+.font {
+    font-family: 'Jaro';
+}
+
+.fontSmall {
+    font-size: small;
+}
+
+.fontMed {
+    font-size: 45px;
+}
+
+.fontBig {
+    font-size: 70px;
+}
+
+.uniform-photo {
+
+width: 500px;
+
+height: 500px;
+
+object-fit: cover;}
+
+ 
+
+.backgroundcolor{
+
+    background-color:#6c91d5;
+
+}
+
+a:link{
+border-width: thin;
+border-color: black;
+background: #0a295b;
+border-style: solid;
+border-collapse: collapse;
+color: #e6b400;
+size: 200px;
+padding: 20px 50px;
+}
+a:hover{
+color: #FFEE8C;
+}
+
+ 
